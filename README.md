@@ -267,7 +267,19 @@ The project does not currently include a Postman collection.
 
 ## Screenshots
 
-No screenshot files are currently present in the project. Assessment screenshots can be added later in a `screenshots/` directory and referenced here using their actual filenames and relative paths.
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/c1ef437b-3888-4d47-ac00-55a0364bb10b" />
+<img width="1600" height="845" alt="image" src="https://github.com/user-attachments/assets/1f85e014-e88a-4d56-b261-faaae6640628" />
+<img width="1600" height="841" alt="image" src="https://github.com/user-attachments/assets/8976ae13-60e3-4e9f-b6c7-976240865788" />
+<img width="1600" height="842" alt="image" src="https://github.com/user-attachments/assets/c041c023-9367-4e86-83d7-3a9f52285793" />
+<img width="1600" height="847" alt="image" src="https://github.com/user-attachments/assets/e9a95fc9-4a35-4f22-9756-f6fb2a3b7d28" />
+<img width="1600" height="852" alt="image" src="https://github.com/user-attachments/assets/2392ac8c-f9ab-4838-9e8a-a26ea473b17a" />
+<img width="1600" height="849" alt="image" src="https://github.com/user-attachments/assets/bbc513ba-761d-4184-960c-9812a3e600ee" />
+
+
+
+
+
+
 
 ## Important Note: In-Memory Storage
 
