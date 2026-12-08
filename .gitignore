@@ -1,0 +1,33 @@
+# Go build outputs
+/bin/
+/build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Local application binaries
+/server
+/task-management-api
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary logs
+*.log
+logs/
+
+# Local environment and secret configuration
+.env
+.env.*
+!.env.example
